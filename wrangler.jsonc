@@ -1,0 +1,5 @@
+{
+  "name": "major-labs",
+  "compatibility_date": "2026-12-29",
+  "assets": { "directory": "./public" }
+}
